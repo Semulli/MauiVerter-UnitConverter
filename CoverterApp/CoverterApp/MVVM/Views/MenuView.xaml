@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CoverterApp.MVVM.Views.MenuView"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="MenuView"
+    NavigationPage.HasNavigationBar="False">
+
+    <ContentPage.Resources>
+        <Color x:Key="AppColor1">#10002B</Color>
+        <Color x:Key="AppColor2">#240046</Color>
+        <Color x:Key="AppColor3">#3c096c</Color>
+        <Color x:Key="AppColor4">#5a189a</Color>
+        <Color x:Key="TextColor">White</Color>
+    </ContentPage.Resources>
+
+    <Grid ColumnDefinitions=".33*, .33*, .33*" RowDefinitions=".1*, .3*, .3*, .3*">
+        <Label
+            Grid.ColumnSpan="3"
+            BackgroundColor="{StaticResource AppColor4}"
+            FontAttributes="Bold"
+            FontSize="Large"
+            HorizontalTextAlignment="Center"
+            Text=" -MAUIVERTER- "
+            TextColor="{StaticResource TextColor}" />
+
+
+        <Grid
+            Grid.Row="1"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor1}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xf0a0;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Information"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+        <Grid
+            Grid.Row="1"
+            Grid.Column="1"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor2}"
+            RowDefinitions=".7*, .3* ">
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xf1b2;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Volume"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+        <Grid
+            Grid.Row="1"
+            Grid.Column="2"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor3}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xf044;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Length"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+
+        <Grid
+            Grid.Row="2"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor2}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xf24e;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Maxx"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+
+        <Grid
+            Grid.Row="2"
+            Grid.Column="1"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor3}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xe803;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Temperature "
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+
+        <Grid
+            Grid.Row="2"
+            Grid.Column="2"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor1}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xf525;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Energy"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+        <Grid
+            Grid.Row="3"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor3}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xf1f2;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Area"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+        <Grid
+            Grid.Row="3"
+            Grid.Column="1"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor1}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xe82a;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Speed"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+        <Grid
+            Grid.Row="3"
+            Grid.Column="2"
+            Padding="15"
+            BackgroundColor="{StaticResource AppColor2}"
+            RowDefinitions=".7*, .3* ">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped" />
+
+
+            </Grid.GestureRecognizers>
+            <Image>
+                <Image.Source>
+                    <FontImageSource
+                        FontFamily="FASolid"
+                        Glyph="&#xe800;"
+                        Size="20" />
+                </Image.Source>
+            </Image>
+            <Label
+                Grid.Row="1"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                HorizontalTextAlignment="Center"
+                Text="Duration"
+                TextColor="{StaticResource TextColor}" />
+        </Grid>
+
+    </Grid>
+</ContentPage>
